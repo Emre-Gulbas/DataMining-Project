@@ -1,0 +1,19 @@
+﻿variable_name,description,type,unit_or_categories,missing_percent,role
+LoanID,Unique loan record identifier,identifier/text,Unique alphanumeric ID,0.00,identifier; excluded from model features
+Age,Borrower age,numeric/integer,years (field meaning),0.00,feature
+Income,Borrower income,numeric/integer,currency not specified in CSV,0.00,feature
+LoanAmount,Loan principal amount,numeric/integer,currency not specified in CSV,0.00,feature
+CreditScore,Borrower credit score,numeric/integer,score points,0.00,feature
+MonthsEmployed,Months employed,numeric/integer,months,0.00,feature
+NumCreditLines,Number of credit lines,numeric/integer,count,0.00,feature
+InterestRate,Loan interest rate,numeric/float,unit/scale not specified in CSV,0.00,feature
+LoanTerm,Loan term,numeric/integer,months (field meaning),0.00,feature
+DTIRatio,Debt-to-income ratio,numeric/float,ratio; convention not specified in CSV,0.00,feature
+Education,Borrower education category,categorical/nominal,Bachelor's; Master's; High School; PhD,0.00,feature
+EmploymentType,Employment category,categorical/nominal,Full-time; Unemployed; Self-employed; Part-time,0.00,feature
+MaritalStatus,Marital status category,categorical/nominal,Divorced; Married; Single,0.00,feature
+HasMortgage,Whether borrower has a mortgage,categorical/binary,Yes; No,0.00,feature
+HasDependents,Whether borrower has dependents,categorical/binary,Yes; No,0.00,feature
+LoanPurpose,Loan purpose category,categorical/nominal,Other; Auto; Business; Home; Education,0.00,feature
+HasCoSigner,Whether loan has a co-signer,categorical/binary,Yes; No,0.00,feature
+Default,Whether the loan defaulted,target/binary integer,0 = no default; 1 = default,0.00,target

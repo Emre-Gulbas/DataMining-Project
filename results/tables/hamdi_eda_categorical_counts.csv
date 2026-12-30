@@ -1,0 +1,23 @@
+﻿feature,category,training_rows,training_percent
+Education,Bachelor's,51352,25.1384
+Education,High School,51170,25.0493
+Education,PhD,50885,24.9098
+Education,Master's,50870,24.9025
+EmploymentType,Part-time,51308,25.1169
+EmploymentType,Unemployed,51059,24.9950
+EmploymentType,Self-employed,50984,24.9583
+EmploymentType,Full-time,50926,24.9299
+MaritalStatus,Married,68310,33.4399
+MaritalStatus,Divorced,68115,33.3444
+MaritalStatus,Single,67852,33.2157
+HasMortgage,Yes,102231,50.0453
+HasMortgage,No,102046,49.9547
+HasDependents,Yes,102142,50.0017
+HasDependents,No,102135,49.9983
+LoanPurpose,Business,41086,20.1129
+LoanPurpose,Home,41032,20.0865
+LoanPurpose,Education,40855,19.9998
+LoanPurpose,Auto,40657,19.9029
+LoanPurpose,Other,40647,19.8980
+HasCoSigner,Yes,102393,50.1246
+HasCoSigner,No,101884,49.8754

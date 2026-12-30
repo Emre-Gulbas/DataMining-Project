@@ -1,0 +1,5 @@
+﻿candidate,false_positive,false_negative
+Emre_HistGradientBoosting_full,13657,1931
+Emre_LogisticRegression_L1_mean_selected,14759,1890
+Hamdi_DecisionTree_full,13646,2272
+Hamdi_DecisionTree_mutual_info_selected,13753,2238

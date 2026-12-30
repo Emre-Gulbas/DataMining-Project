@@ -1,0 +1,10 @@
+﻿feature,lower_iqr_fence,upper_iqr_fence,flagged_rows,flagged_percent,method
+Age,-6.5000,93.5000,0,0.0000,1.5 x IQR; review flag only
+Income,-52186.5000,217241.5000,0,0.0000,1.5 x IQR; review flag only
+LoanAmount,-118087.0000,373185.0000,0,0.0000,1.5 x IQR; review flag only
+CreditScore,24.5000,1124.5000,0,0.0000,1.5 x IQR; review flag only
+MonthsEmployed,-58.5000,177.5000,0,0.0000,1.5 x IQR; review flag only
+NumCreditLines,0.5000,4.5000,0,0.0000,1.5 x IQR; review flag only
+InterestRate,-9.4750,36.4850,0,0.0000,1.5 x IQR; review flag only
+LoanTerm,-12.0000,84.0000,0,0.0000,1.5 x IQR; review flag only
+DTIRatio,-0.3000,1.3000,0,0.0000,1.5 x IQR; review flag only

@@ -1,0 +1,11 @@
+﻿original_feature,mean_absolute_grouped_shap,mean_signed_shap_sum_of_encoded_columns,encoded_column_count,encoded_columns
+Age,0.1036760009172032,-0.031221976396926553,1,numeric__Age
+InterestRate,0.08126552233680699,0.015072751729373205,1,numeric__InterestRate
+MonthsEmployed,0.05768038618842156,-0.008882270389707852,1,numeric__MonthsEmployed
+Income,0.051514442543013,0.02484958875560781,1,numeric__Income
+LoanAmount,0.04476143341302433,0.0050603509087904655,1,numeric__LoanAmount
+HasCoSigner,0.02363061147460894,-0.0047800961788082765,2,categorical__HasCoSigner_No; categorical__HasCoSigner_Yes
+HasDependents,0.020497388048111454,0.0021232953514646402,2,categorical__HasDependents_No; categorical__HasDependents_Yes
+EmploymentType,0.019662623861739868,-0.004467980742589113,4,categorical__EmploymentType_Full-time; categorical__EmploymentType_Part-time; categorical__EmploymentType_Self-employed; categorical__EmploymentType_Unemployed
+CreditScore,0.018037190222248756,-0.002017783122192202,1,numeric__CreditScore
+NumCreditLines,0.015056889586156549,-0.005493930993748948,1,numeric__NumCreditLines

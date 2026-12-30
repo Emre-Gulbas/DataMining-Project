@@ -1,0 +1,5 @@
+﻿candidate,true_negative,false_positive,false_negative,true_positive,false_positive_rate_among_actual_nondefaults,false_negative_rate_among_actual_defaults,source
+Emre_HistGradientBoosting_full,31482,13657,1931,4000,0.302554,0.325577,Previously saved final_test_results.csv confusion counts; no row-level predictions available
+Emre_LogisticRegression_L1_mean_selected,30380,14759,1890,4041,0.326968,0.318665,Previously saved final_test_results.csv confusion counts; no row-level predictions available
+Hamdi_DecisionTree_full,31493,13646,2272,3659,0.302311,0.383072,Previously saved final_test_results.csv confusion counts; no row-level predictions available
+Hamdi_DecisionTree_mutual_info_selected,31386,13753,2238,3693,0.304681,0.377339,Previously saved final_test_results.csv confusion counts; no row-level predictions available

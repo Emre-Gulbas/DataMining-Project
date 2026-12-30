@@ -1,0 +1,26 @@
+﻿attribute,metric,min_group,min_value,max_group,max_value,absolute_gap,gap_percentage_points
+AgeGroup,default_rate,65+,0.047578,<25,0.210087,0.162510,16.250950
+AgeGroup,recall_tpr,65+,0.219017,<25,0.893049,0.674032,67.403196
+AgeGroup,false_positive_rate,65+,0.050382,<25,0.677839,0.627457,62.745714
+AgeGroup,precision,55-64,0.177473,<25,0.259481,0.082008,8.200779
+AgeGroup,balanced_accuracy,65+,0.584318,35-44,0.663848,0.079530,7.952989
+Education,default_rate,PhD,0.106141,High School,0.128376,0.022235,2.223470
+Education,recall_tpr,PhD,0.654879,High School,0.702086,0.047207,4.720683
+Education,false_positive_rate,PhD,0.280736,High School,0.336046,0.055310,5.531019
+Education,precision,PhD,0.216914,High School,0.235306,0.018392,1.839210
+Education,balanced_accuracy,High School,0.683020,Master's,0.688444,0.005424,0.542415
+MaritalStatus,default_rate,Married,0.103909,Divorced,0.125640,0.021732,2.173181
+MaritalStatus,recall_tpr,Married,0.640744,Divorced,0.701916,0.061172,6.117246
+MaritalStatus,false_positive_rate,Married,0.271613,Divorced,0.326259,0.054645,5.464547
+MaritalStatus,precision,Married,0.214792,Divorced,0.236143,0.021351,2.135105
+MaritalStatus,balanced_accuracy,Single,0.684109,Divorced,0.687829,0.003720,0.371991
+HasDependents,default_rate,Yes,0.105187,No,0.127067,0.021880,2.188022
+HasDependents,recall_tpr,Yes,0.642591,No,0.705810,0.063219,6.321862
+HasDependents,false_positive_rate,Yes,0.273934,No,0.334679,0.060745,6.074549
+HasDependents,precision,Yes,0.216149,No,0.234878,0.018729,1.872929
+HasDependents,balanced_accuracy,Yes,0.684329,No,0.685565,0.001237,0.123656
+EmploymentType,default_rate,Full-time,0.094824,Unemployed,0.136156,0.041332,4.133235
+EmploymentType,recall_tpr,Full-time,0.605923,Unemployed,0.726841,0.120919,12.091865
+EmploymentType,false_positive_rate,Full-time,0.242402,Unemployed,0.355250,0.112848,11.284784
+EmploymentType,precision,Full-time,0.207518,Unemployed,0.243847,0.036329,3.632939
+EmploymentType,balanced_accuracy,Self-employed,0.679455,Part-time,0.687174,0.007718,0.771842

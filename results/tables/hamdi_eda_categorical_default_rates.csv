@@ -1,0 +1,23 @@
+﻿feature,category,default_rate,training_rows,default_rate_percent
+Education,Bachelor's,0.1209,51352,12.0891
+Education,High School,0.1284,51170,12.8376
+Education,Master's,0.1090,50870,10.8984
+Education,PhD,0.1061,50885,10.6141
+EmploymentType,Full-time,0.0948,50926,9.4824
+EmploymentType,Part-time,0.1190,51308,11.8987
+EmploymentType,Self-employed,0.1145,50984,11.4467
+EmploymentType,Unemployed,0.1362,51059,13.6156
+MaritalStatus,Divorced,0.1256,68115,12.5640
+MaritalStatus,Married,0.1039,68310,10.3909
+MaritalStatus,Single,0.1189,67852,11.8876
+HasMortgage,No,0.1235,102046,12.3454
+HasMortgage,Yes,0.1088,102231,10.8812
+HasDependents,No,0.1271,102135,12.7067
+HasDependents,Yes,0.1052,102142,10.5187
+LoanPurpose,Auto,0.1206,40657,12.0594
+LoanPurpose,Business,0.1223,41086,12.2304
+LoanPurpose,Education,0.1178,40855,11.7758
+LoanPurpose,Home,0.1026,41032,10.2627
+LoanPurpose,Other,0.1174,40647,11.7401
+HasCoSigner,No,0.1287,101884,12.8725
+HasCoSigner,Yes,0.1036,102393,10.3591

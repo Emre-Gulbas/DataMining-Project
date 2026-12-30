@@ -1,0 +1,10 @@
+﻿feature,pearson_correlation_with_Default
+Age,-0.1679
+Income,-0.0998
+MonthsEmployed,-0.0982
+CreditScore,-0.0337
+LoanTerm,0.0003
+DTIRatio,0.0201
+NumCreditLines,0.0284
+LoanAmount,0.0871
+InterestRate,0.1310

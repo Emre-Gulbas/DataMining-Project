@@ -1,0 +1,20 @@
+configuration_id,student,model,feature_subset,feature_count_onehot,pooled_training_oof_roc_auc,fold_roc_auc_mean,fold_roc_auc_std,oof_rows,source
+Emre_HistGradientBoosting_full,Emre,HistGradientBoosting,full,31,0.75371668,0.75373695,0.00312919,204277,model_cv_comparison_all.csv
+Emre_HistGradientBoosting_selected,Emre,HistGradientBoosting,selected,31,0.75371654,0.75373682,0.00312888,204277,model_cv_comparison_all.csv
+Emre_XGBoost_full,Emre,XGBoost,full,31,0.74900075,0.74902163,0.00264416,204277,model_cv_comparison_all.csv
+Emre_XGBoost_selected,Emre,XGBoost,selected,31,0.74900075,0.74902163,0.00264416,204277,model_cv_comparison_all.csv
+Emre_LogisticRegression_selected,Emre,LogisticRegression,selected,31,0.74787781,0.74789496,0.00416831,204277,model_cv_comparison_all.csv
+Emre_LogisticRegression_full,Emre,LogisticRegression,full,31,0.74787781,0.74789496,0.00416831,204277,model_cv_comparison_all.csv
+Emre_LogisticRegression_L1_mean_selected,Emre,LogisticRegression,selected_mean_threshold,11,0.74237585,0.74239097,0.00384299,204277,final_model_candidates_frozen.csv + emre_l1_selector_tuning.csv
+Emre_DecisionTree_selected,Emre,DecisionTree,selected,31,0.72092769,0.72086981,0.00299698,204277,model_cv_comparison_all.csv
+Emre_DecisionTree_full,Emre,DecisionTree,full,31,0.72092752,0.72086962,0.00299762,204277,model_cv_comparison_all.csv
+Hamdi_DecisionTree_full,Hamdi,DecisionTree,full,31,0.72092752,0.72086962,0.00299762,204277,model_cv_comparison_all.csv
+Hamdi_DecisionTree_selected,Hamdi,DecisionTree,selected,12,0.71689969,0.71681338,0.00344841,204277,model_cv_comparison_all.csv
+Hamdi_KNN_full,Hamdi,KNN,full,31,0.69975997,0.69970252,0.00477293,204277,model_cv_comparison_all.csv
+Hamdi_KNN_selected,Hamdi,KNN,selected,12,0.69586661,0.69590633,0.00641330,204277,model_cv_comparison_all.csv
+Hamdi_RandomForest_full,Hamdi,RandomForest,full,31,0.68925484,0.68927562,0.00308025,204277,model_cv_comparison_all.csv
+Hamdi_RandomForest_selected,Hamdi,RandomForest,selected,12,0.67808093,0.67805110,0.00446535,204277,model_cv_comparison_all.csv
+Hamdi_ExtraTrees_selected,Hamdi,ExtraTrees,selected,12,0.67175172,0.67181679,0.00719786,204277,model_cv_comparison_all.csv
+Hamdi_ExtraTrees_full,Hamdi,ExtraTrees,full,31,0.67156063,0.67157658,0.00340843,204277,model_cv_comparison_all.csv
+Emre_DummyClassifier_full,Emre,DummyClassifier,baseline,0,0.49997471,0.50000000,0.00000000,204277,model_cv_comparison_all.csv
+Hamdi_DummyClassifier_full,Hamdi,DummyClassifier,baseline,0,0.49997471,0.50000000,0.00000000,204277,model_cv_comparison_all.csv

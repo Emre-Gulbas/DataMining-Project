@@ -16,7 +16,6 @@ The local file is `Loan_default.csv`, attributed to the [Kaggle Loan Default Pre
 - `src/`: shared configuration, preprocessing, CV, training diagnostics and interpretation code.
 - `data/processed/`: shared split and CV row indices.
 - `results/tables/` and `results/plots/`: saved EDA, CV, fairness, SHAP and evaluation outputs.
-- `docs/`: report requirements and methodology notes.
 
 ## Installation
 

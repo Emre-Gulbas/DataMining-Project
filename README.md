@@ -32,8 +32,8 @@ In Jupyter, select the registered `Python (.venv) LoanDefaultPrediction` kernel.
 
 ## Notebook order
 
-1. `notebooks/01_emre_modeling.ipynb`
-2. `notebooks/02_hamdi_eda_modeling.ipynb`
+1. `notebooks/EmreGulbas_24040102016_LoanDefault_FEE308_1.ipynb`
+2. `notebooks/HamdiKucuk_23040102043_LoanDefault_FEE308_2.ipynb`
 
 The notebooks use saved CV and final-evaluation artifacts in their comparison tables. Do not rerun final test evaluation.
 
@@ -43,7 +43,7 @@ Both paths use the same stratified 80/20 train/test split, seed 42, and the same
 
 ## Repository and presentation
 
-- GitHub repository: **[add the team's repository URL]**
-- Presentation/video: **[add the public or unlisted YouTube URL]**
+- GitHub repository: https://github.com/Emre-Gulbas/DataMining-Project
+- Presentation/video: https://www.youtube.com/watch?v=vNApYU7GN4o
 
 The course brief also requires submitting the deliverables to ALMS as one ZIP file, with each team member uploading individually.
